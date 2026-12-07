@@ -1,6 +1,6 @@
 # STEM-News
 
-This repository accompanies *STEM-News: Selective Tri-layer Evolving Memory for Agents over Dynamic News Streams* by Huizi Song, Xiaoke Yu, Yifan Meng, Xiaobin Tan, Jingxian Shuai, and Shuangwu Chen.
+This repository accompanies *STEM-News: Selective Tri-layer Evolving Memory for Agents over Dynamic News Streams*.
 
 STEM-News maintains event, state, and experience memories as news reports arrive. We evaluate it on **SportsNewsMem**, a benchmark with 4,187 events and 347 questions. For each question, only reports published by the query time are available to the system.
 
